@@ -74,3 +74,5 @@ src/
 - **React 18** (Create React App)
 - **No external UI libraries** — all styling is inline JS + a minimal global CSS file
 - **localStorage** — dark mode preference persisted across sessions
+
+# Zorvyn-Assignment
